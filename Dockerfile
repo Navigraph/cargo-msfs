@@ -23,6 +23,6 @@ COPY Cargo.toml Cargo.toml
 COPY Cargo.lock Cargo.lock
 
 # Build and install cargo-msfs binary
-RUN cargo install --path .
+RUN cargo install --locked --path .
 
 LABEL org.opencontainers.image.source=https://github.com/Navigraph/cargo-msfs
